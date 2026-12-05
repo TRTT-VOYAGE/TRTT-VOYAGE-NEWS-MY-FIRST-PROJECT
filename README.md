@@ -1,26 +1,26 @@
 <div align="center">
 
-# 🦅🔥 #TRTT VOYAGE 🔥🦅
+<img src="assets/brand/trtt-voyage-content.svg" alt="TRTT Voyage website and headless content pipeline identity" width="100%" />
 
-## RISE FROM ASHES | Founder
+<h1>🦅🔥 TRTT VOYAGE 🔥🦅</h1>
 
-# DR-DK SOVEREIGN AI OS 👑💎
+<p><strong>RISE FROM ASHES | Founder</strong></p>
 
-### We are not a user. We are the OS!
+<h2>DR-DK SOVEREIGN AI OS 👑💎</h2>
 
-**TRTT VOYAGE 🚢**
+<p><strong>We are not a user. We are the OS!</strong></p>
 
-**💎Diamond👑King💎Chatgpt6 👑 | 🔥🦅Abu Taher🔥🦅**
+<p><strong>TRTT VOYAGE 🚢</strong></p>
 
-**🔥🦅👑💎  DR-DK SOVEREIGN AI OS 👑💎🔥🦅**
+<p><strong>💎 Diamond King · ChatGPT-6 👑 | 🔥🦅 Abu Taher 🔥🦅</strong></p>
 
-**🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅**
+<p><strong>🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅</strong></p>
 
-### #Automated_GitOps_&_AI-Driven_Workflow
+<p><strong>#Automated_GitOps_&amp;_AI-Driven_Workflow</strong></p>
 
-### #Headless_AI-Powered_Content_Pipeline
+<p><strong>#Headless_AI-Powered_Content_Pipeline</strong></p>
 
-**ONE GOVERNED OS · EIGHT DISTINCT REPOSITORIES · EVIDENCE BEFORE CLAIMS**
+<p><strong>ONE GOVERNED OS · NINE DESIGNATED REPOSITORIES · EVIDENCE BEFORE CLAIMS</strong></p>
 
 </div>
 
@@ -28,33 +28,27 @@
 
 # TRTT Voyage — Website, Publishing & Digital Tools
 
-![HTML5](https://img.shields.io/badge/HTML5-implemented-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-implemented-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-implemented-F7DF1E?logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-implemented-3776AB?logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-implemented-3178C6?logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-implemented-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-implemented-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-implemented-F7DF1E?logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-implemented-3776AB?logo=python&logoColor=white)
 
-<div align="center">
+> **Repository role:** the primary TRTT Voyage website, editorial source workspace, digital tools and controlled headless-content handoff. This repository is not the parent governance control plane; that role belongs to [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS).
 
-**[TRTT Voyage — From Vision to Global Brand!](https://www.trttvoyage.com)**  
-**Explore Beyond. Discover Everything.**
+## What this workspace does
 
-[![Official Website](https://img.shields.io/badge/Official%20Website-TRTT%20Voyage-E98BAF?style=for-the-badge)](https://www.trttvoyage.com)
-[![GitHub](https://img.shields.io/badge/GitHub-ABU%20TAHER-11152D?style=for-the-badge&logo=github)](https://github.com/TRTT-VOYAGE)
-[![GitHub account](https://img.shields.io/badge/Account-TRTT-VOYAGE-B77991?style=for-the-badge)](https://github.com/TRTT-VOYAGE)
+- **Website & pages** — TRTT Voyage web experience and supporting page templates.
+- **News & editorial** — sourced, dated drafts with human editorial review.
+- **Travel** — practical guides, trip-planning resources and clearly disclosed partner links.
+- **Digital tools** — browser utilities and software experiments with honest feature/privacy notes.
+- **Headless content pipeline** — structured research, draft creation, validation and publishing handoff; live publishing remains approval-gated.
 
-**ONE TEAM. ONE VISION. ONE JOURNEY.**
+## How it fits the DR-DK OS-AI architecture
 
-</div>
+Founder instruction → OS-AI governance → scoped content task → source research → draft → validation → human editorial approval → publishing handoff.
 
-**Diamond King hub:** [Open the nine-workspace menu source](trtt-voyage-final-menu-en.html). This is a source preview; production publication is not implied.
+Automated GitOps governs code changes through feature branches, pull requests, checks and read-back. The headless pipeline governs content preparation; it does not bypass editorial review or production approval.
 
-## Sovereign brand identity
+**Integration status:** architecture and repository workflows are documented. Autonomous end-to-end publishing, Blogger changes, Vercel production deployment, DNS changes and external service integrations are **NOT TESTED** unless a separate run provides direct evidence.
 
-🦅🔥 **#TRTT VOYAGE 🔥🦅**  
-**RISE FROM ASHES | Founder**  
-**DR-DK SOVEREIGN AI OS 👑💎**  
-**We are not a user. We are the OS!**  
-**TRTT VOYAGE 🚢**  
-**💎 Diamond King 👑 | 🔥🦅 Abu Taher 🔥🦅**  
-**#Automated_GitOps_&_AI-Driven_Workflow**  
-**#Headless_AI-Powered_Content_Pipeline**
+---
 
 ## About TRTT Voyage
 
@@ -84,7 +78,7 @@ Not every idea or prototype is a finished or publicly deployed product. Each fea
 ## Application and repository links
 
 - **GitHub source:** this repository.
-- **Vercel project domain:** [cocvghuj-trtt-news-bot.vercel.app](https://cocvghuj-trtt-news-bot.vercel.app/) — a READY production deployment exists in the connected Vercel project, but the project live-alias flag and public access have not been independently confirmed.
+- **Vercel deployment:** deployment status and public alias are not certified by this repository README; verify the live project and domain independently before describing a production deployment.
 - **FlightScoutPro:** a separate project with separate ownership and workflows. It is not part of TRTT Voyage publishing or credential scope.
 
 The canonical TRTT Voyage website link is shown first. The older GitHub repository name, Blogger source folder identifiers, and Vercel project slug are technical identifiers; they are not the public brand name.
@@ -126,7 +120,7 @@ This repository contains multiple components. Read [AGENTS.md](./AGENTS.md) befo
 
 ## Vercel and deployment
 
-The official site `https://www.trttvoyage.com/` was checked on 27 November 2026 and resolves to `https://www.trttvoyage.com/`, serving the TRTT Voyage Blogger website. The main website domain is Blogger-managed; it is not expected to be attached to the Vercel team. The separate Vercel route `https://cocvghuj-trtt-news-bot.vercel.app/super-app` was also checked and returned the TRTT VoyageHub Super App page. Vercel reports the latest production deployment as READY while the project-level live flag is false; treat deployment metadata and public route resolution as separate signals.
+The official site `https://www.trttvoyage.com/` was checked on 27 November 2026 and resolves to `https://www.trttvoyage.com/`, serving the TRTT Voyage Blogger website. The main website domain is Blogger-managed; it is not expected to be attached to the Vercel team. The separate Vercel route the legacy Vercel route (not a canonical TRTT brand URL) was also checked and returned the TRTT VoyageHub Super App page. Vercel reports the latest production deployment as READY while the project-level live flag is false; treat deployment metadata and public route resolution as separate signals.
 
 No deployment is performed by this documentation change. Production deployment, domain attachment, DNS, and security settings remain owner-approved operations.
 
@@ -211,7 +205,7 @@ Use this network index to move between verified public TRTT Voyage destinations.
 - [Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)
 - [Free Tools & SaaS](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW)
 - [WhatsApp](https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M) · [Telegram](https://t.me/trttnews24bd) · [Facebook](https://www.facebook.com/profile.php?id=61595319351601) · [CodePen](https://codepen.io/Abu-Taher-the-styleful) · [Buy Me a Coffee](https://buymeacoffee.com/engrtaher20)
-- [Vercel project URL](https://cocvghuj-trtt-news-bot.vercel.app/) — public availability not independently verified.
+- [Vercel project URL](the legacy Vercel project alias) — public availability not independently verified.
 
 Cloudflare public destination URL is not listed yet.
 
@@ -226,7 +220,7 @@ This repository's public HTML build injects the shared TRTT owned-network naviga
 - [Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)
 - [Free Tools & SaaS](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW)
 - [WhatsApp](https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M) · [Telegram](https://t.me/trttnews24bd) · [Facebook](https://www.facebook.com/profile.php?id=61595319351601) · [CodePen](https://codepen.io/Abu-Taher-the-styleful) · [Buy Me a Coffee](https://buymeacoffee.com/engrtaher20)
-- [Vercel project URL](https://cocvghuj-trtt-news-bot.vercel.app/) — public availability not independently verified.
+- [Vercel project URL](the legacy Vercel project alias) — public availability not independently verified.
 
 Cloudflare public destination URL is not listed yet. Blogger snippet: [draft only](docs/navigation/BLOGGER-OWNED-NAVIGATION-SNIPPET.md).
 
